@@ -1,0 +1,1 @@
+Her türlü sorunlarınız ve önerileriniz için mzygameshelifli@gmail.com adresi üzerinden bizimle iletişime geçebilirsiniz.
